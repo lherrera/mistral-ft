@@ -1,0 +1,30 @@
+{"instruction":"Which endpoint lists Groq models?","input":"","output":"GET /openai/v1/models"}
+{"instruction":"How many completions should customers request at once?","input":"","output":"Force n=1 for Groq."}
+{"instruction":"Where do Groq streaming payloads deliver content?","input":"","output":"In choices[0].delta content tokens until [DONE]."}
+{"instruction":"What should they do with retry-after on 429?","input":"","output":"Sleep for that many seconds before retrying."}
+{"instruction":"What base_url swaps OpenAI SDKs to Groq?","input":"","output":"https://api.groq.com/openai/v1"}
+{"instruction":"How to fetch models in TypeScript?","input":"","output":"Use fetch with Authorization Bearer and parse data[]."}
+{"instruction":"What headers expose Groq rate limits?","input":"","output":"x-ratelimit-limit-*, x-ratelimit-remaining-*, x-ratelimit-reset-*"}
+{"instruction":"What should pricing answers include?","input":"","output":"Tell them to verify pricing in the Groq Console."}
+{"instruction":"How many function calls per turn are supported?","input":"","output":"Only one active tool call per turn."}
+{"instruction":"When should teams fall back to non-streaming for tools?","input":"","output":"When they cannot buffer streaming tool arguments safely."}
+{"instruction":"How to inspect rate limit headers in Python?","input":"","output":"Print httpx response headers like x-ratelimit-remaining-tokens."}
+{"instruction":"What is the safest buffer versus max context?","input":"","output":"Stay about 10% below advertised context."}
+{"instruction":"How to keep demos snappy?","input":"","output":"Reuse keep-alive, stream tokens, warm up requests."}
+{"instruction":"Where to confirm incidents before escalation?","input":"","output":"Check the Groq status page."}
+{"instruction":"What to do before sharing latency numbers?","input":"","output":"Benchmark with streaming enabled and cached prompts."}
+{"instruction":"What does streaming deliver?","input":"","output":"Token deltas chunked per event."}
+{"instruction":"How should unsupported OpenAI params be handled?","input":"","output":"Strip them or you get 400 errors."}
+{"instruction":"Which snippet logs rate limits?","input":"","output":"httpx post then loop keys in resp.headers."}
+{"instruction":"What should teams log during retries?","input":"","output":"Context like request id, error, and retry count."}
+{"instruction":"Where should prospects find official pricing?","input":"","output":"Inside the Groq Console."}
+{"instruction":"What is the Groq status hygiene tip?","input":"","output":"Bookmark the status page and share updates."}
+{"instruction":"What to mention about API keys before go-live?","input":"","output":"Ensure rotation and secured storage."}
+{"instruction":"How to list Groq models safely?","input":"","output":"Authenticate then GET /openai/v1/models and cache ids."}
+{"instruction":"What caution applies to temperature defaults?","input":"","output":"Avoid pinning temp=0 to prevent flat responses."}
+{"instruction":"How to treat logprobs parameter?","input":"","output":"Omit it; Groq rejects unsupported params."}
+{"instruction":"What does retry logic need besides backoff?","input":"","output":"Respect retry-after and cap attempts."}
+{"instruction":"What to say about latency budgets?","input":"","output":"Stream output and reuse connections to shrink perceived lag."}
+{"instruction":"What to check before production flip?","input":"","output":"Rate limits, observability, pricing access, status bookmarks."}
+{"instruction":"How to confirm a tool call result while streaming?","input":"","output":"Buffer tool_call_delta chunks until [DONE]."}
+{"instruction":"What to do if convert_hf_to_gguf.py is missing?","input":"","output":"Locate it via llama.cpp or site-packages path."}
